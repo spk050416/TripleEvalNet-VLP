@@ -12,7 +12,7 @@ The pipeline consists of three sequential steps designed to filter high-quality 
 
 ### Step 2: Ranging Confidence Estimation
 - **Script**: `step2_ranging_confidence_estimation.py`
-- **Output**: A consolidated `ranging_score` (0-1). It maps predicted absolute errors to a confidence interval where 1.0 represents the highest reliability.
+- **Output**: A consolidated `ranging_score` (0-1). 
 
 ### Step 3: Localization Reliability Estimation
 - **Script**: `step3_localization_reliability_estimation.py`
